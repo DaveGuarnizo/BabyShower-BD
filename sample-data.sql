@@ -1,6 +1,6 @@
 -- Sample data for Baby Shower Database
 -- Updated to match the new schema with roles and invitation tokens
-USE babyshower_db;
+USE BabyShower;
 
 -- Insert sample users (Parents and Admin)
 INSERT INTO users (username, email, password, first_name, last_name, phone, role) VALUES

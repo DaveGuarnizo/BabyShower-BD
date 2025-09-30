@@ -1,11 +1,11 @@
 -- Baby Shower Database Schema for SQL Azure
--- Database: babyshower_db
+-- Database: BabyShower
 -- Based on detailed requirements document
 
 -- Create database (run this first)
--- CREATE DATABASE babyshower_db;
+-- CREATE DATABASE BabyShower;
 
-USE babyshower_db;
+USE BabyShower;
 
 -- Users table for authentication (Parents and Admin)
 CREATE TABLE users (
